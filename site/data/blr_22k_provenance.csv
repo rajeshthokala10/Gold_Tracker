@@ -634,9 +634,9 @@ date_ist,price_inr_per_g,price_inr_per_10g,source_url,captured_utc,unit_note
 2026-02-07,14117.0,141170.0,https://web.archive.org/web/20260209085602/https://www.livemint.com/gold-prices/bangalore,2026-02-09T08:56:02Z,inferred 1 g from the price level
 2026-02-08,14383.0,143830.0,https://web.archive.org/web/20260209085602/https://www.livemint.com/gold-prices/bangalore,2026-02-09T08:56:02Z,inferred 1 g from the price level
 2026-02-09,14382.0,143820.0,https://web.archive.org/web/20260209085602/https://www.livemint.com/gold-prices/bangalore,2026-02-09T08:56:02Z,inferred 1 g from the price level
-2026-02-10,14504.0,145040.0,https://web.archive.org/web/20260216031552/https://www.livemint.com/gold-prices/bangalore,2026-02-16T03:15:52Z,inferred 1 g from the price level
-2026-02-11,14584.0,145840.0,https://web.archive.org/web/20260216031552/https://www.livemint.com/gold-prices/bangalore,2026-02-16T03:15:52Z,inferred 1 g from the price level
-2026-02-12,14659.0,146590.0,https://web.archive.org/web/20260216031552/https://www.livemint.com/gold-prices/bangalore,2026-02-16T03:15:52Z,inferred 1 g from the price level
+2026-02-10,14504.0,145040.0,https://web.archive.org/web/20260212040756/https://www.livemint.com/gold-prices/bangalore,2026-02-12T04:07:56Z,inferred 1 g from the price level
+2026-02-11,14584.0,145840.0,https://web.archive.org/web/20260212040756/https://www.livemint.com/gold-prices/bangalore,2026-02-12T04:07:56Z,inferred 1 g from the price level
+2026-02-12,14584.0,145840.0,https://web.archive.org/web/20260212040756/https://www.livemint.com/gold-prices/bangalore,2026-02-12T04:07:56Z,inferred 1 g from the price level
 2026-02-13,14547.0,145470.0,https://web.archive.org/web/20260216031552/https://www.livemint.com/gold-prices/bangalore,2026-02-16T03:15:52Z,inferred 1 g from the price level
 2026-02-14,14307.0,143070.0,https://web.archive.org/web/20260216031552/https://www.livemint.com/gold-prices/bangalore,2026-02-16T03:15:52Z,inferred 1 g from the price level
 2026-02-15,14488.0,144880.0,https://web.archive.org/web/20260216031552/https://www.livemint.com/gold-prices/bangalore,2026-02-16T03:15:52Z,inferred 1 g from the price level
@@ -732,9 +732,9 @@ date_ist,price_inr_per_g,price_inr_per_10g,source_url,captured_utc,unit_note
 2026-05-17,14530.05,145300.5,https://web.archive.org/web/20260519180957/https://www.livemint.com/gold-prices/bangalore,2026-05-19T18:09:57Z,inferred 1 g from the price level
 2026-05-18,14608.09,146080.9,https://web.archive.org/web/20260519180957/https://www.livemint.com/gold-prices/bangalore,2026-05-19T18:09:57Z,inferred 1 g from the price level
 2026-05-19,14572.09,145720.9,https://web.archive.org/web/20260519180957/https://www.livemint.com/gold-prices/bangalore,2026-05-19T18:09:57Z,inferred 1 g from the price level
-2026-05-20,14660.03,146600.3,https://web.archive.org/web/20260526161355/https://www.livemint.com/gold-prices/bangalore,2026-05-26T16:13:55Z,inferred 1 g from the price level
-2026-05-21,14605.62,146056.2,https://web.archive.org/web/20260526161355/https://www.livemint.com/gold-prices/bangalore,2026-05-26T16:13:55Z,inferred 1 g from the price level
-2026-05-22,14540.77,145407.7,https://web.archive.org/web/20260526161355/https://www.livemint.com/gold-prices/bangalore,2026-05-26T16:13:55Z,inferred 1 g from the price level
+2026-05-20,14660.03,146600.3,https://web.archive.org/web/20260522070348/https://www.livemint.com/gold-prices/bangalore,2026-05-22T07:03:48Z,inferred 1 g from the price level
+2026-05-21,14605.62,146056.2,https://web.archive.org/web/20260522070348/https://www.livemint.com/gold-prices/bangalore,2026-05-22T07:03:48Z,inferred 1 g from the price level
+2026-05-22,14585.01,145850.1,https://web.archive.org/web/20260522070348/https://www.livemint.com/gold-prices/bangalore,2026-05-22T07:03:48Z,inferred 1 g from the price level
 2026-05-23,14540.77,145407.7,https://web.archive.org/web/20260526161355/https://www.livemint.com/gold-prices/bangalore,2026-05-26T16:13:55Z,inferred 1 g from the price level
 2026-05-24,14540.77,145407.7,https://web.archive.org/web/20260526161355/https://www.livemint.com/gold-prices/bangalore,2026-05-26T16:13:55Z,inferred 1 g from the price level
 2026-05-25,14591.42,145914.2,https://web.archive.org/web/20260526161355/https://www.livemint.com/gold-prices/bangalore,2026-05-26T16:13:55Z,inferred 1 g from the price level
